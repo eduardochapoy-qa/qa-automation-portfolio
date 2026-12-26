@@ -1,0 +1,23 @@
+{
+  "name": "qa-automation-portfolio",
+  "version": "1.0.0",
+  "description": "- Manual Testing, Test Plans & Bug Reporting (Jira)\r - API Testing & Assertions (Postman)\r - Database Validation (SQL)\r - Web UI Automation (Playwright & JavaScript)",
+  "main": "qa-basics.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eduardochapoy-qa/qa-automation-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/eduardochapoy-qa/qa-automation-portfolio/issues"
+  },
+  "homepage": "https://github.com/eduardochapoy-qa/qa-automation-portfolio#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
