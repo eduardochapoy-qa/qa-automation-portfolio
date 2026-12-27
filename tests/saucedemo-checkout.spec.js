@@ -14,7 +14,7 @@ test('TC-AUTO-03: Complete End-to-End purchase flow for Sauce Labs Backpack', as
     // 3. Go to Cart & verify item is listed
   await page.locator('.shopping_cart_link').click();
   await expect(page).toHaveURL(/cart\.html/);
-  await expect(page.locator('.inventory_item_name')).toHaveText('Sauce Labs Backpack');
+  await expect(page.locator('.cart_item .inventory_item_name')).toHaveText('Sauce Labs Backpack');
 
   // 4. Proceed to Checkout & fill shipping details
   await page.locator('#checkout').click();
